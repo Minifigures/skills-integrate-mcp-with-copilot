@@ -61,7 +61,7 @@ jobs:
       - name: Get changed files
         id: changed-files
         continue-on-error: true
-        uses: tj-actions/changed-files@v46.0.3
+        uses: tj-actions/changed-files@823fcebdb31bb35fdf2229d9f769b400309430d0 # v46.0.3
 
       - name: Check for changes in src folder
         id: check-src-changes
